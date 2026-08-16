@@ -1,0 +1,185 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hello",
+                "hi",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "good evening",
+                "hello assistant",
+                "hi there"
+            ],
+            "responses": [
+                "Hello! 👋 I'm the JUIT AI Assistant. How can I help you?",
+                "Hi! 👋 Ask me anything about JUIT.",
+                "Hello! I can help you with academics, exams, hostel, library and campus information."
+            ]
+        },
+
+        {
+            "tag": "juit_info",
+            "patterns": [
+                "what is JUIT",
+                "what does JUIT stand for",
+                "tell me about JUIT",
+                "where is JUIT",
+                "where is Jaypee University of Information Technology",
+                "give me information about JUIT",
+                "tell me about the university",
+                "what kind of university is JUIT"
+            ],
+            "responses": [
+                "JUIT stands for Jaypee University of Information Technology. It is located at Waknaghat in Himachal Pradesh."
+            ]
+        },
+
+        {
+            "tag": "academics",
+            "patterns": [
+                "tell me about academics",
+                "what courses does JUIT offer",
+                "what programs are offered",
+                "what can I study at JUIT",
+                "what departments are there",
+                "tell me about the departments",
+                "what branches are available",
+                "what undergraduate programs are available",
+                "what postgraduate programs are available"
+            ],
+            "responses": [
+                "JUIT offers undergraduate, postgraduate and doctoral programs in areas including engineering, computer science, biotechnology and related disciplines. Please refer to the official JUIT website for the latest program information."
+            ]
+        },
+
+        {
+            "tag": "examination",
+            "patterns": [
+                "when are the exams",
+                "when are semester exams",
+                "exam schedule",
+                "tell me about exams",
+                "when is my exam",
+                "when are the end semester exams",
+                "when are examinations",
+                "where can I find the exam schedule",
+                "tell me about the examination system"
+            ],
+            "responses": [
+                "Examination schedules are published by the university. Please check the latest official academic calendar or examination notices for exact dates."
+            ]
+        },
+
+        {
+            "tag": "library",
+            "patterns": [
+                "what are the library timings",
+                "when does the library open",
+                "when does the library close",
+                "tell me about the library",
+                "library timing",
+                "library hours",
+                "where is the library",
+                "can I borrow books",
+                "what facilities does the library have",
+                "tell me about library facilities"
+            ],
+            "responses": [
+                "The JUIT library provides students with access to academic books, journals and other learning resources. Please check the latest official JUIT resources for current timings and services."
+            ]
+        },
+
+        {
+            "tag": "hostel",
+            "patterns": [
+                "tell me about hostel",
+                "what hostel facilities are available",
+                "what are the hostel rules",
+                "hostel rules",
+                "how are hostel rooms allocated",
+                "tell me about hostel rooms",
+                "what facilities are available in hostel",
+                "hostel information",
+                "where can I find hostel information",
+                "can students stay in hostel"
+            ],
+            "responses": [
+                "JUIT provides residential hostel facilities for students. For current hostel rules, room allocation, timings and other regulations, please refer to the latest official hostel information."
+            ]
+        },
+
+        {
+            "tag": "campus",
+            "patterns": [
+                "tell me about the campus",
+                "what facilities are on campus",
+                "what facilities does JUIT have",
+                "tell me about campus facilities",
+                "what is available on campus",
+                "where are the campus facilities",
+                "is there a cafeteria",
+                "what sports facilities are available",
+                "tell me about sports facilities"
+            ],
+            "responses": [
+                "JUIT has various academic, residential, recreational and student facilities on campus. Specific facilities and their availability can be checked through official JUIT resources."
+            ]
+        },
+
+        {
+            "tag": "clubs",
+            "patterns": [
+                "what clubs are there",
+                "tell me about clubs",
+                "what student clubs are available",
+                "how can I join a club",
+                "student activities",
+                "extracurricular activities",
+                "what societies are there",
+                "tell me about student activities",
+                "are there technical clubs"
+            ],
+            "responses": [
+                "JUIT has student clubs and activities covering technical, cultural, sports and other interests. Students can check current student activity information for available clubs and joining procedures."
+            ]
+        },
+
+        {
+            "tag": "contacts",
+            "patterns": [
+                "important contacts",
+                "how can I contact the university",
+                "JUIT contact information",
+                "university contact number",
+                "how do I contact administration",
+                "administration contact",
+                "where can I find contact information",
+                "who should I contact",
+                "JUIT office contact"
+            ],
+            "responses": [
+                "For official contact information, please refer to the Contact section of the JUIT website so that you have the latest verified phone numbers and email addresses."
+            ]
+        },
+
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thank you",
+                "thanks",
+                "thank you so much",
+                "thanks assistant",
+                "that helped",
+                "helpful",
+                "great thanks"
+            ],
+            "responses": [
+                "You're welcome! 😊",
+                "Happy to help! 🎓",
+                "You're welcome! Let me know if you have another question."
+            ]
+        }
+    ]
+}

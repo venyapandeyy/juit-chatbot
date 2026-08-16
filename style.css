@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.chat-container {
+    width: 90%;
+    max-width: 700px;
+    height: 650px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* Header */
+
+.chat-header {
+    background: #172554;
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.chat-header h1 {
+    margin-bottom: 8px;
+}
+
+.chat-header p {
+    font-size: 14px;
+}
+
+/* Chat area */
+
+.chat-box {
+    flex: 1;
+
+    padding: 20px;
+
+    overflow-y: auto;
+}
+
+/* Bot message */
+
+.bot-message {
+    background: #e8eefc;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    width: fit-content;
+    max-width: 75%;
+
+    margin-bottom: 15px;
+}
+
+.bot-message strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* User message */
+
+.user-message {
+    background: #172554;
+    color: white;
+
+    padding: 12px 15px;
+
+    border-radius: 12px;
+
+    width: fit-content;
+    max-width: 75%;
+
+    margin-left: auto;
+    margin-bottom: 15px;
+}
+
+/* Quick questions */
+
+.quick-questions {
+    padding: 10px 15px;
+
+    display: flex;
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+.quick-questions button {
+    padding: 8px 12px;
+
+    border: 1px solid #172554;
+
+    background: white;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+.quick-questions button:hover {
+    background: #172554;
+    color: white;
+}
+
+/* Input */
+
+.input-area {
+    display: flex;
+
+    padding: 15px;
+
+    border-top: 1px solid #ddd;
+}
+
+.input-area input {
+    flex: 1;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 15px;
+}
+
+.input-area button {
+    margin-left: 10px;
+
+    width: 50px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #172554;
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    background: #1e3a8a;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .chat-container {
+        width: 95%;
+        height: 90vh;
+    }
+
+    .chat-header h1 {
+        font-size: 22px;
+    }
+
+    .bot-message,
+    .user-message {
+        max-width: 85%;
+    }
+}
